@@ -1,0 +1,7 @@
+candidate_id,relevance_tier,notes
+EXAMPLE_CAND_001,3,"Strong recsys/IR background at a product company; near-perfect fit"
+EXAMPLE_CAND_002,2,"Good ML skills but mostly services/consulting industry"
+EXAMPLE_CAND_003,1,"Marginal domain overlap; mostly unrelated backend experience"
+EXAMPLE_CAND_004,0,"Pure computer-vision background, no IR/recsys signal"
+EXAMPLE_CAND_005,0,"Honeypot-like profile: skills/experience inconsistent"
+

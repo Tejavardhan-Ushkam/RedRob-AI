@@ -1,0 +1,12 @@
+data/candidates.jsonl
+data/candidates.jsonl.gz
+artifacts/*.parquet
+artifacts/*.npz
+artifacts/bm25_index/*
+artifacts/model_cache/
+__pycache__/
+*.pyc
+*.csv
+!eval/hand_labels.csv
+!eval/sample_submission.csv
+

@@ -1,0 +1,53 @@
+{
+  "title": "Senior AI Engineer — Founding Team",
+  "company": "Redrob AI",
+  "required_skills": [
+    "embeddings-based retrieval (sentence-transformers, OpenAI embeddings, BGE, E5)",
+    "vector databases or hybrid search infra (Pinecone, Weaviate, Qdrant, Milvus, OpenSearch, Elasticsearch, FAISS)",
+    "Python",
+    "evaluation frameworks for ranking systems (NDCG, MRR, MAP, offline-to-online correlation, A/B testing)"
+  ],
+  "preferred_skills": [
+    "LLM fine-tuning (LoRA, QLoRA, PEFT)",
+    "learning-to-rank models (XGBoost-based or neural)",
+    "HR-tech / recruiting tech / marketplace products",
+    "distributed systems or large-scale inference optimization",
+    "open-source contributions in AI/ML"
+  ],
+  "min_experience_years": 5,
+  "max_experience_years": 9,
+  "ideal_experience_years": "6-8 total, 4-5 in applied ML/AI at product companies",
+  "location": "Pune or Noida, India (hybrid, flexible cadence)",
+  "welcome_locations": ["Hyderabad", "Pune", "Mumbai", "Delhi NCR"],
+  "work_mode": "hybrid",
+  "visa_sponsorship": false,
+  "notice_period_preference": "sub-30-day strongly preferred; can buy out up to 30 days; 30+ days still in scope but bar is higher",
+  "do_not_want": [
+    "pure research / academic background with no production deployment",
+    "LangChain-only AI experience under 12 months without substantial pre-LLM-era ML production experience",
+    "senior engineers who haven't written production code in 18+ months (pure architecture/tech-lead drift)",
+    "title-chasers: Senior->Staff->Principal by switching companies every ~1.5 years",
+    "framework enthusiasts: GitHub full of tutorials/demo blog posts, no systems depth",
+    "career spent entirely at consulting/services firms (TCS, Infosys, Wipro, Accenture, Cognizant, Capgemini, HCL, Tech Mahindra, Mindtree, Mphasis) with no prior product-company experience",
+    "primary expertise in computer vision, speech, or robotics without significant NLP/IR exposure",
+    "5+ years entirely on closed-source proprietary systems with zero external validation (no papers, talks, open-source)"
+  ],
+  "positive_signals": [
+    "production experience with embeddings-based retrieval deployed to real users",
+    "production experience with vector databases or hybrid search infrastructure",
+    "has shipped an end-to-end ranking, search, or recommendation system to real users at meaningful scale",
+    "strong opinions on hybrid vs dense retrieval, offline vs online evaluation, fine-tune vs prompt — defensible with real systems built",
+    "currently at a services firm but with prior product-company experience (explicitly OK per JD)",
+    "open-source contributions, papers, talks, or blog posts as external validation"
+  ],
+  "behavioral": [
+    "open_to_work_flag",
+    "recently active (last_active_date)",
+    "high recruiter_response_rate",
+    "notice_period_days <= 30 strongly preferred",
+    "down-weight perfect-on-paper candidates who are inactive or unresponsive"
+  ],
+  "explicit_trap_warning": "The 'right answer' is NOT 'find candidates whose skills section contains the most AI keywords' — that is an intentional trap in the dataset. A candidate with all the AI keywords but a title like 'Marketing Manager' is not a fit. A candidate who never says 'RAG' or 'Pinecone' but has clearly built a recommendation system at a product company IS a fit.",
+  "expected_pool_size": "Narrow profile; organizers expect ~10 great matches out of 100K, not 1000 maybes."
+}
+
